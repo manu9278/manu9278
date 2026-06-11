@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Emmanuel Muchule 
 
-<!--
-**manu9278/manu9278** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning Projectr management at Jomo Kenyatta University of Agriculture and Technology 
+- I'm interested in Artificial Intelligence and Machine learning.
+- I'm looking to collaborate on Project planning and Agri-tech
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- Artificial intelligence and Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Urban food hives (link) — short description
+
+## How to Reach Me
+- Email: emmanuelmuchule@gmail.com
+- LinkedIn: Emmanuel Muchule 
