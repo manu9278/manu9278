@@ -1,7 +1,7 @@
 # Hi, I'm Emmanuel Muchule 
 
 ## About Me
-- I'm currently learning Projectr management at Jomo Kenyatta University of Agriculture and Technology 
+- I'm currently learning Project management at Jomo Kenyatta University of Agriculture and Technology 
 - I'm interested in Artificial Intelligence and Machine learning.
 - I'm looking to collaborate on Project planning and Agri-tech
 
